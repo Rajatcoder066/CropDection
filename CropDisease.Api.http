@@ -1,0 +1,11 @@
+@CropDisease.Api_HostAddress = http://localhost:5057
+
+GET {{CropDisease.Api_HostAddress}}/api/model/status
+Accept: application/json
+
+###
+
+GET {{CropDisease.Api_HostAddress}}/api/diseases
+Accept: application/json
+
+###
