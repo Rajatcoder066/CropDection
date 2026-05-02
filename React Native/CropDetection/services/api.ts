@@ -11,7 +11,7 @@ import * as SecureStore from 'expo-secure-store';
 //  • Physical device on same Wi-Fi: use your computer's LAN IP
 //  • Make sure your backend is listening on 0.0.0.0 and not only localhost
 // ──────────────────────────────────────────────
-export const BASE_URL = 'http://192.168.0.104:5057';
+export const BASE_URL = 'http://192.168.0.103:5057';
 
 const TOKEN_KEY = 'auth_token';
 

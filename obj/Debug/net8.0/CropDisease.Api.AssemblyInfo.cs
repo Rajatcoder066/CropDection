@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CropDisease.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+69203b4d19f3422907378760b0d641b48d1c96d5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8e0074cef132b568e54cdfd6095fd5df87a1407c")]
 [assembly: System.Reflection.AssemblyProductAttribute("CropDisease.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CropDisease.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
